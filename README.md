@@ -11,10 +11,8 @@ Author: Shilpa Suresh Kumar
 **Source:** City of Long Beach open data portal, *Animal Shelter Intakes and Outcomes*:
 https://data.longbeach.gov/explore/assets/animal-shelter-intakes-and-outcomes/view/
 
-The city's dataset is updated continuously. This file is a fixed snapshot (records through December 2024),
-as archived by the TidyTuesday project in March 2025
-(https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-03-04),
-so that the analysis results stay reproducible.
+The city's dataset is updated continuously. This file is a fixed copy taken in March 2025
+(records from January 2017 to December 2024), so that the analysis results stay reproducible.
 
 ## Loading the data
 
